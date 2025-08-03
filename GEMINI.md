@@ -44,7 +44,11 @@
 ## 主要なファイル構成
 
 -   `src/main.ts`: Phaserゲーム全体の設定ファイル。
--   `src/scenes/GameScene.ts`: ゲームのメインロジックが記述されているシーンファイル。
--   `src/player.ts`: プレイヤー（パドル）のクラス。
--   `src/ball.ts`: ボールのクラス。
--   `src/block.ts`: ブロックのクラス。
+-   `src/scenes/`: 各ゲーム画面（シーン）を管理するディレクトリ。
+    -   `GameScene.ts`: ゲームのメインロジックが記述されているシーンファイル。
+    -   `TitleScene.ts`: タイトル画面のシーンファイル。
+    -   `GameOverScene.ts`: ゲームオーバー画面のシーンファイル。
+-   `src/game_objects/`: ゲームに登場するオブジェクトのクラスを管理するディレクトリ。
+    -   `player.ts`: プレイヤー（パドル）のクラス。
+    -   `ball.ts`: ボールのクラス。
+    -   `block.ts`: ブロックのクラス。
