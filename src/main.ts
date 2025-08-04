@@ -3,6 +3,7 @@ import Phaser from 'phaser';
 import { GameScene } from './scenes/GameScene';
 import { TitleScene } from './scenes/TitleScene';
 import { GameOverScene } from './scenes/GameOverScene';
+import { GameClearScene } from './scenes/GameClearScene';
 
 // Phaserゲーム全体の設定を行うオブジェクトです。
 const config: Phaser.Types.Core.GameConfig = {
@@ -16,7 +17,7 @@ const config: Phaser.Types.Core.GameConfig = {
   backgroundColor: '#b0cdffff',
   // ゲームに使用するシーンの配列です。ここで指定したシーンがPhaserに登録されます。
   // 配列の最初に指定したシーンが、ゲーム起動時に最初に表示されます。
-  scene: [TitleScene, GameScene, GameOverScene],
+  scene: [TitleScene, GameScene, GameOverScene, GameClearScene],
   // ゲームキャンバスを配置するHTML要素のIDを指定します。'index.html'内の<div id="app"></div>に対応します。
   parent: 'app',
   // ゲームに物理エンジンを設定します。

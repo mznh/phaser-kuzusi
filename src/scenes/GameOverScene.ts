@@ -22,7 +22,7 @@ export class GameOverScene extends Phaser.Scene {
       .text(400, 350, 'クリックでリトライ', {
         fontFamily: '"M PLUS Rounded 1c"',
         fontSize: '32px',
-        color: '#333333',
+        color: '#ffffffff',
       })
       .setOrigin(0.5);
 
